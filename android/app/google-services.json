@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78010993080",
+    "project_id": "supermarket-app-e3653",
+    "storage_bucket": "supermarket-app-e3653.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78010993080:android:e9b16450ed04e17d6d274d",
+        "android_client_info": {
+          "package_name": "com.example.supermarket_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3EBehwCK9TWn2ePz5TWlkZd4RNqtITlw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
